@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dancing 4 Fun: Colour Burst (direction D) (concept)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#2E0F3D;--mute:#5E4D6B;--lav:#EDE6FA;--blush:#F7E4F3;--pink:#E445C8;--violet:#8A55F0;--cyan:#3FC3E8;--glass:rgba(255,255,255,.55);--edge:rgba(255,255,255,.75)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--plum);font:400 17px/1.6 Manrope,system-ui,sans-serif;background:linear-gradient(160deg,var(--lav) 0%,#F3E9F8 45%,var(--blush) 100%);min-height:100vh;overflow-x:clip;position:relative}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px;position:relative}
+h1,h2,h3{font-family:Unbounded,system-ui,sans-serif;margin:0;font-weight:800;letter-spacing:-.01em}
+h2{font-size:40px;line-height:1.1}
+h3{font-size:20px;line-height:1.2}
+/* floating colour orbs: their logo's powder burst, softened */
+.orb{position:absolute;border-radius:50%;filter:blur(2px);opacity:.85;pointer-events:none;z-index:0;background:radial-gradient(circle at 30% 30%,var(--pink),var(--violet) 55%,var(--cyan))}
+.o1{width:240px;height:240px;left:-120px;top:140px}
+.o2{width:130px;height:130px;right:0;top:96px;background:radial-gradient(circle at 70% 30%,var(--cyan),var(--violet) 60%,var(--pink))}
+.o3{width:90px;height:90px;left:44%;top:660px;opacity:.55}
+.top{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 0}
+.mark{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:Unbounded;font-weight:800;font-size:18px}
+.mark img{width:44px;height:44px;border-radius:50%}
+nav{display:flex;gap:30px;font-weight:500;font-size:15px}
+nav a{text-decoration:none}
+nav a:hover{color:var(--pink)}
+.btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:999px;padding:15px 30px;color:#fff;background:linear-gradient(90deg,var(--cyan),var(--violet) 30%,var(--pink) 50%,var(--violet) 70%,var(--cyan)) 0 0/200% 100%;transition:transform .2s,background-position .6s}
+.btn:hover{background-position:100% 0}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:scale(.98)}
+.btn.line{background:transparent;color:var(--plum);box-shadow:inset 0 0 0 1.5px var(--violet);padding:11px 22px}
+.hero{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;padding:30px 0 70px}
+.stack{font-family:Unbounded;line-height:1.02}
+.stack span{display:block;font-weight:500;font-size:46px}
+.stack strong{display:block;font-weight:800;font-size:124px;letter-spacing:-.03em;line-height:.95}
+.stack em{display:block;font-style:normal;font-weight:800;font-size:66px;padding-bottom:.08em;background:linear-gradient(90deg,var(--cyan),var(--violet) 25%,var(--pink) 50%,var(--violet) 75%,var(--cyan)) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:19px;color:var(--mute);max-width:38ch;margin:22px 0 30px}
+.acts{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.play{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font-weight:700}
+.play i{width:56px;height:56px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 0 0 6px rgba(255,255,255,.5),0 0 0 7px rgba(138,85,240,.35)}
+.play i::after{content:"";width:14px;height:18px;background:var(--violet);clip-path:polygon(0 0,100% 50%,0 100%);margin-left:4px}
+.stage{position:relative;aspect-ratio:1/1;max-width:540px;width:100%;justify-self:end}
+.disc{position:absolute;inset:6%;border-radius:50%;overflow:hidden}
+.disc::before{content:"";position:absolute;inset:0;border-radius:50%;background:linear-gradient(160deg,var(--pink),var(--violet) 55%,var(--cyan))}
+.ring{position:absolute;inset:0;border-radius:50%;border:1.5px solid rgba(228,69,200,.45)}
+.stage figure{position:absolute;left:2%;right:2%;bottom:8%;margin:0;background:var(--glass);border:1px solid var(--edge);border-radius:24px;padding:10px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 30px 60px -28px rgba(0,0,0,.3)}
+.stage img{width:100%;aspect-ratio:1316/836;object-fit:cover;border-radius:16px;display:block}
+.stage figcaption{font-size:13px;color:var(--mute);padding:8px 6px 2px}
+.ages{position:relative;z-index:1;padding:20px 0 80px}
+.ages h2{margin-bottom:28px;max-width:16ch}
+.strip{display:grid;grid-template-columns:1fr 1.25fr 1fr 1.1fr;gap:14px}
+.age{background:var(--glass);border:1px solid var(--edge);border-radius:24px;padding:24px 22px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.age b{display:block;font-family:Unbounded;font-size:34px;line-height:1;margin-bottom:12px;color:var(--violet)}
+.age p{margin:6px 0 0;color:var(--mute);font-size:15px}
+.age .d{display:block;margin-top:12px;font-weight:700;font-size:14px}
+.age{transition:transform .4s cubic-bezier(.16,1,.3,1)}
+.age:hover{transform:translateY(-6px) rotate(-1deg)}
+.ph{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:1px 9px;background:#fff;color:var(--violet);vertical-align:1px}
+/* the nine styles, rolling past */
+.marq{position:relative;z-index:1;margin:0 0 70px;overflow:hidden;padding:18px 0;border-block:1px solid rgba(138,85,240,.25);background:rgba(255,255,255,.35)}
+.track{display:flex;width:max-content}
+.track span{font-family:Unbounded;font-weight:800;font-size:54px;line-height:1;padding:0 28px;display:flex;align-items:center;gap:56px;white-space:nowrap}
+.track span:nth-child(odd){color:transparent;-webkit-text-stroke:1.5px var(--plum)}
+.track span::after{content:"";width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 30% 30%,var(--pink),var(--violet) 55%,var(--cyan))}
+.shows{position:relative;z-index:1;padding:0 0 80px}
+.shows h2{margin-bottom:10px}
+.shows .note{color:var(--mute);margin:0 0 28px;max-width:60ch}
+.collage{display:grid;grid-template-columns:1.45fr 1fr;grid-template-rows:auto auto;gap:18px}
+.collage figure{margin:0;background:var(--glass);border:1px solid var(--edge);border-radius:24px;padding:10px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.collage .big{grid-row:span 2}
+.collage .fr{border-radius:16px;overflow:hidden;aspect-ratio:4/3}
+.collage .big .fr{aspect-ratio:auto;height:calc(100% - 64px);min-height:380px}
+.collage img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.16,1,.3,1)}
+.collage figure:hover img{transform:scale(1.05)}
+.collage figcaption{padding:12px 8px 4px;font-size:14px;color:var(--mute)}
+.collage figcaption b{display:block;font-family:Unbounded;font-size:17px;color:var(--plum);margin-bottom:2px}
+.band{position:relative;z-index:1;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;padding:56px;margin:0 0 80px;border-radius:32px;color:#fff;background:linear-gradient(120deg,var(--plum),#4B1C6B 60%,#5A2A8C)}
+.band blockquote{font-family:Unbounded;font-weight:500;font-size:30px;line-height:1.25;margin:0}
+.band cite{display:block;font-style:normal;font-size:14px;color:#D9C8EA;margin-top:14px}
+.band p{margin:0 0 18px;color:#E7DBF2}
+.find{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:0 0 70px}
+.find p{margin:6px 0 0;color:var(--mute)}
+footer{position:relative;z-index:1;border-top:1px solid rgba(46,15,61,.15);padding:22px 0 44px;font-size:14px;color:var(--mute)}
+footer p{margin:0 0 6px;max-width:90ch}
+.pod{height:12px;width:auto;vertical-align:-1px;margin-right:8px;color:var(--plum)}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--plum);color:#fff;padding:12px 18px;border-radius:12px;opacity:0;pointer-events:none;transition:opacity .2s;max-width:90vw;z-index:5}
+#toast.on{opacity:1}
+@media (prefers-reduced-transparency:reduce){.stage figure,.age{background:#fff;backdrop-filter:none;-webkit-backdrop-filter:none}}
+@media (prefers-reduced-motion:no-preference){
+  .orb{translate:var(--px,0) var(--py,0);transition:translate .6s cubic-bezier(.16,1,.3,1)}
+  .o1{animation:drift 9s ease-in-out infinite alternate}
+  .o2{animation:drift2 7s ease-in-out infinite alternate}
+  @keyframes drift2{from{transform:translate(0,0) scale(.95)}to{transform:translate(-18px,30px) scale(1)}}
+  .o3{animation:drift 11s ease-in-out infinite alternate}
+  @keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(14px,34px) scale(1.08)}}
+  .disc::before{animation:turn 18s linear infinite}
+  @keyframes turn{to{transform:rotate(360deg)}}
+  .ring{animation:breathe 5s ease-in-out infinite alternate}
+  @keyframes breathe{from{transform:scale(.97);opacity:.6}to{transform:scale(1.03);opacity:1}}
+  .stage figure{animation:float 6s ease-in-out infinite alternate}
+  @keyframes float{from{transform:translateY(0) rotate(-1deg)}to{transform:translateY(-14px) rotate(1deg)}}
+  .stack em{animation:shimmer 6s linear infinite}
+  @keyframes shimmer{to{background-position:-200% 0}}
+  .track{animation:roll 32s linear infinite}
+  .marq:hover .track{animation-play-state:paused}
+  @keyframes roll{to{transform:translateX(-50%)}}
+  .m .stack>*,.m .hero p,.m .acts,.m .stage{opacity:0;transform:translateY(30px);animation:rise 1s cubic-bezier(.16,1,.3,1) forwards;animation-delay:var(--d,0s)}
+  .m .stack strong{transform:scale(.85);transform-origin:left bottom}
+  .m .stage{animation-name:pop}
+  @keyframes rise{to{opacity:1;transform:none}}
+  @keyframes pop{from{opacity:0;transform:scale(.9) rotate(-4deg)}to{opacity:1;transform:none}}
+  .m .stack em{animation:rise 1s cubic-bezier(.16,1,.3,1) forwards,shimmer 6s linear infinite;animation-delay:var(--d),0s}
+  .m [data-r]{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.16,1,.3,1),transform .9s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0s)}
+  .m [data-r].in{opacity:1;transform:none}
+  .m .age[data-r].in:hover{transform:translateY(-6px) rotate(-1deg);transition-delay:0s}
+}
+@media (max-width:900px){
+  nav{display:none}
+  .top .btn{display:none}
+  .hero{grid-template-columns:1fr;padding:6px 0 50px}
+  .stack span{font-size:28px}.stack strong{font-size:74px}.stack em{font-size:42px}
+  .stage{justify-self:center}
+  .strip{grid-template-columns:1fr 1fr}
+  .strip>*{min-width:0}
+  .age b{font-size:clamp(20px,6.4vw,34px)}
+  .band{grid-template-columns:1fr;padding:30px 24px}
+  .collage{grid-template-columns:1fr}.collage .big{grid-row:auto}.collage .big .fr{height:auto;min-height:0;aspect-ratio:4/3}
+  .track span{font-size:34px;gap:34px;padding:0 17px}.track span::after{width:16px;height:16px}
+  .marq{margin-bottom:50px}
+  .band blockquote{font-size:22px}
+  .find{grid-template-columns:1fr}
+  h2{font-size:28px}
+  .o1{width:160px;height:160px;left:-90px}.o2{width:100px;height:100px}.o3{display:none}
+}
+</style>
+</head>
+<body>
+<div style="background:#17201B;color:#fff;font:500 14px/1.4 system-ui,sans-serif;padding:9px 20px;position:relative;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;z-index:2147483000"><span style="display:inline-flex;align-items:center;gap:8px"><svg style="height:12px;width:auto;color:#fff" viewBox="0 0 487.5 208.5" role="img" aria-label="Pete Owen Design logo"><path fill="currentColor" d="M487.5,10.6h-41.2v15.5c-15.3-10.6-33.9-16.8-53.8-16.8-30.1,0-57,14.1-74.4,36-17.4-21.9-44.3-36-74.4-36s-57,14.1-74.4,36c-17.4-21.9-44.3-36-74.4-36C44.8,9.4,3.8,48,0,96.9h-.3v100.3h41.2v-14.5c15.3,10.6,33.9,16.8,53.8,16.8,30.1,0,57-14.1,74.4-36,17.4,21.9,44.3,36,74.4,36s57-14.1,74.4-36c17.4,21.9,44.3,36,74.4,36,52.4,0,95.1-42.6,95.1-95.1s0-1.3,0-1.9h0V10.6h0ZM94.6,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8ZM243.5,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8ZM392.4,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8Z"/></svg> Design idea by Pete Owen Design. Not the live Dancing 4 Fun website.</span><a href="../index.html" style="color:#fff;font-weight:700">Back to the start</a></div>
+<div class="orb o1" aria-hidden="true"></div><div class="orb o2" aria-hidden="true"></div><div class="orb o3" aria-hidden="true"></div>
+<div class="wrap">
+<header class="top">
+  <a class="mark" href="#"><img src="files/fb-logo.jpg" alt="Dancing 4 Fun logo">Dancing 4 Fun</a>
+  <nav aria-label="Main"><a href="#ages">Classes</a><a href="#shows">Shows</a><a href="#" data-nb="Summer camp">Summer camp</a><a href="#find">Find us</a></nav>
+  <a class="btn line" href="tel:07902968869">07902 968869</a>
+</header>
+
+<section class="hero">
+  <div>
+    <h1 class="stack"><span style="--d:.05s">Barnton's</span><strong style="--d:.18s">DANCE</strong><span style="--d:.32s">school,</span><em style="--d:.46s">4 fun.</em></h1>
+    <p style="--d:.6s">Ballet, tap, jazz, urban and more at Christ Church, from age 2.</p>
+    <div class="acts" style="--d:.72s">
+      <a class="btn" href="https://m.me/dancing4funuk">Try a class</a>
+      <a class="play" href="https://www.facebook.com/dancing4funuk" target="_blank" rel="noopener"><i aria-hidden="true"></i>Watch us on Facebook</a>
+    </div>
+  </div>
+  <div class="stage" style="--d:.3s">
+    <div class="disc" aria-hidden="true"></div><div class="ring" aria-hidden="true"></div>
+    <figure>
+      <img src="files/fb-camp-show-green.jpg" alt="Summer camp dancers in blue T-shirts jumping on and in front of the stage under green and blue lights">
+      <figcaption>Summer camp show day, August 2026.</figcaption>
+    </figure>
+  </div>
+</section>
+
+</div>
+<div class="marq" aria-hidden="true"><div class="track"><span>Ballet</span><span>Tap</span><span>Jazz</span><span>Lyrical</span><span>Contemporary</span><span>Urban</span><span>Musical theatre</span><span>Pointe</span><span>Acro</span><span>Ballet</span><span>Tap</span><span>Jazz</span><span>Lyrical</span><span>Contemporary</span><span>Urban</span><span>Musical theatre</span><span>Pointe</span><span>Acro</span></div></div>
+<div class="wrap">
+
+<section class="ages" id="ages">
+  <h2 data-r>From age 2 to the Vintage</h2>
+  <div class="strip">
+    <div class="age" data-r><b>2+</b><h3>Pre-school</h3><p>First ballet and tap steps.</p><span class="d"><span class="ph">day and time to confirm</span></span></div>
+    <div class="age" data-r style="--d:.08s"><b>Grades</b><h3>Primary and grades</h3><p><span class="ph">ages to confirm</span> Ballet, tap, jazz, lyrical, musical theatre, plus Acro and Urban.</p><span class="d"><span class="ph">days and times to confirm</span></span></div>
+    <div class="age" data-r style="--d:.16s"><b>Seniors</b><h3>Older students</h3><p><span class="ph">ages to confirm</span> Contemporary, lyrical and pointe.</p><span class="d"><span class="ph">day and time to confirm</span></span></div>
+    <div class="age" data-r style="--d:.24s"><b>17+</b><h3>Grown ups</h3><p>Beginners and improvers. First class free, then pay as you go.</p><span class="d">Evenings <span class="ph">day to confirm</span></span></div>
+  </div>
+</section>
+
+<section class="shows" id="shows">
+  <h2 data-r>On real stages</h2>
+  <p class="note" data-r>Every dancer, from the tiniest to the Vintage adults, gets to perform on a real stage, with costumes, lights and tickets for the family. Photos from the August summer camp show stand in for each one.</p>
+  <div class="collage">
+    <figure class="big" data-r><div class="fr"><img src="files/fb-camp-show-pink.jpg" alt="Dozens of dancers in blue T-shirts on and in front of the stage under pink and blue lights" loading="lazy"></div><figcaption><b>Christmas Wonderland</b>Sir John Deane's, 13 December 2026. Both shows sold out.</figcaption></figure>
+    <figure data-r style="--d:.1s"><div class="fr"><img src="files/fb-show-solo-kneel.jpg" alt="A dancer kneeling under pink and blue light" loading="lazy"></div><figcaption><b>The Wickedness of Oz</b>Winsford Academy Theatre</figcaption></figure>
+    <figure data-r style="--d:.2s"><div class="fr"><img src="files/fb-show-solo-leap.jpg" alt="A dancer mid leap, arms wide, under red and blue light" loading="lazy"></div><figcaption><b>Peter Pan The Ballet</b>The Grange Theatre, Hartford</figcaption></figure>
+  </div>
+</section>
+
+<section class="band" data-r>
+  <div>
+    <blockquote>“My daughter adores it here!”</blockquote>
+    <cite>A parent, on Facebook. Everyone who has reviewed us recommends us.</cite>
+  </div>
+  <div>
+    <p>Christmas Wonderland sold out, both shows. Next show tickets will be on TicketSource. <span class="ph">date to confirm</span></p>
+    <a class="btn" href="https://www.ticketsource.co.uk/dancing4fun" target="_blank" rel="noopener">Show tickets</a>
+  </div>
+</section>
+
+<section class="find" id="find">
+  <div><h3>Where</h3><p>Christ Church, Barnton<br>Northwich CW8 4JH</p></div>
+  <div><h3>Call or email</h3><p><a href="tel:07902968869">07902 968869</a><br><a href="mailto:dancing4funuk@gmail.com">dancing4funuk@gmail.com</a></p></div>
+  <div><h3>Who teaches</h3><p>Miss Sandra runs the school. Miss Chloe teaches Urban.</p></div>
+</section>
+</div>
+
+<footer><div class="wrap">
+  <p><svg class="pod" viewBox="0 0 487.5 208.5" role="img" aria-label="Pete Owen Design logo"><path fill="currentColor" d="M487.5,10.6h-41.2v15.5c-15.3-10.6-33.9-16.8-53.8-16.8-30.1,0-57,14.1-74.4,36-17.4-21.9-44.3-36-74.4-36s-57,14.1-74.4,36c-17.4-21.9-44.3-36-74.4-36C44.8,9.4,3.8,48,0,96.9h-.3v100.3h41.2v-14.5c15.3,10.6,33.9,16.8,53.8,16.8,30.1,0,57-14.1,74.4-36,17.4,21.9,44.3,36,74.4,36s57-14.1,74.4-36c17.4,21.9,44.3,36,74.4,36,52.4,0,95.1-42.6,95.1-95.1s0-1.3,0-1.9h0V10.6h0ZM94.6,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8ZM243.5,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8ZM392.4,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8Z"/></svg>Concept design by Pete Owen Design. Not the live Dancing 4 Fun website.</p>
+  <p>Classes, venue, teachers and contact details come from the Dancing 4 Fun Facebook page (December 2026). Class times and fees are not public and are marked as placeholders. The photographs are theirs, all from their August 2026 summer camp show, used as placeholders, including for the other shows; the quote is from a parent's public review.</p>
+</div></footer>
+<div id="toast" role="status"></div>
+<script>
+document.querySelectorAll("[data-nb]").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var t=document.getElementById("toast");t.textContent="The "+a.dataset.nb+" page isn't built in this concept yet.";t.classList.add("on");setTimeout(function(){t.classList.remove("on")},2600)})});
+(function(){
+if(!matchMedia("(prefers-reduced-motion: no-preference)").matches||!("IntersectionObserver" in window))return;
+document.documentElement.classList.add("m");
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll("[data-r]").forEach(function(el){io.observe(el)});
+if(!matchMedia("(pointer: fine)").matches)return;
+var orbs=document.querySelectorAll(".orb"),raf=0;
+addEventListener("pointermove",function(e){if(raf)return;raf=requestAnimationFrame(function(){raf=0;var x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;orbs.forEach(function(o,i){var k=(i+1)*14;o.style.setProperty("--px",(-x*k)+"px");o.style.setProperty("--py",(-y*k)+"px")})})});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dancing 4 Fun: can people find you online? (online check)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --page:#F4F6F3; --card:#FFFFFF; --ink:#17201B; --soft:#55615A; --line:#DCE2DD;
+    --good:#1F6B45; --good-bg:#E3F0E8; --fix:#B4381B; --fix-bg:#F8E6E0; --r:10px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--page);color:var(--ink);font:400 18px/1.6 "Schibsted Grotesk",system-ui,sans-serif}
+  a{color:inherit}
+  .wrap{max-width:860px;margin:0 auto;padding:0 24px}
+  .bar{background:var(--ink);color:#fff;font-size:14px;padding:10px 0}
+  .bar .wrap{display:flex;gap:8px 24px;flex-wrap:wrap;justify-content:space-between}
+  header{padding:64px 0 40px}
+  h1{font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:800;margin:0 0 20px;max-width:15ch}
+  .lede{font-size:21px;color:var(--soft);max-width:56ch;margin:0}
+  .score{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px 32px;margin:8px 0 56px}
+  .score b{font-size:76px;line-height:1;font-weight:800;letter-spacing:-.04em}
+  .score b span{color:var(--soft);font-size:34px;letter-spacing:0}
+  .score p{margin:0;max-width:44ch}
+  h2{font-size:30px;line-height:1.15;letter-spacing:-.015em;margin:0 0 8px}
+  .sub{color:var(--soft);margin:0 0 28px;max-width:60ch}
+  .big{background:var(--ink);color:#fff;border-radius:var(--r);padding:36px 36px 32px;margin:0 0 56px}
+  .big h2{font-size:34px;max-width:20ch;margin-bottom:16px}
+  .big p{max-width:58ch;margin:0 0 14px;color:#E4EAE6}
+  .big p:last-child{margin-bottom:0}
+  .big strong{color:#fff}
+  .tag{display:inline-block;font-size:14px;font-weight:700;border-radius:999px;padding:3px 12px;margin-bottom:14px}
+  .tag.fix{background:var(--fix-bg);color:var(--fix)}
+  .tag.good{background:var(--good-bg);color:var(--good)}
+  .big .tag{background:#fff;color:var(--fix)}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px 30px;margin:0 0 16px}
+  .item h3{font-size:22px;line-height:1.25;margin:0 0 8px}
+  .item p{margin:0 0 10px;max-width:62ch}
+  .item p:last-child{margin-bottom:0}
+  .item .how{color:var(--good);font-weight:500}
+  .goods{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0 0 56px}
+  .goods .item{margin:0}
+  .goods h3{font-size:19px}
+  .goods p{font-size:16px;color:var(--soft)}
+  section{margin:0 0 56px}
+  .next{border-top:2px solid var(--ink);padding-top:28px}
+  .next p{max-width:60ch}
+  footer{border-top:1px solid var(--line);padding:24px 0 48px;font-size:15px;color:var(--soft)}
+  footer p{margin:0 0 8px;max-width:70ch}
+  @media (max-width:700px){
+    body{font-size:17px}
+    header{padding:40px 0 28px}
+    .score{grid-template-columns:1fr;gap:10px;padding:24px}
+    .big{padding:28px 24px}
+    .item{padding:22px 22px}
+    .goods{grid-template-columns:1fr}
+  }
+  .pod{height:13px;width:auto;vertical-align:-1px;margin-right:9px}
+  .by{display:inline-flex;align-items:center}
+  footer .pod{height:15px;color:var(--ink)}
+  footer .by{display:inline}
+  .btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;border-radius:var(--r);padding:13px 22px;margin-top:6px}
+  .btn:hover{background:#2B3A32}
+  .bar a{text-decoration:none}
+  .bar a:hover{text-decoration:underline}
+  .ai{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:32px 32px 24px}
+  .airows{display:grid;gap:0;margin:0 0 18px}
+  .airow{display:grid;grid-template-columns:92px 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+  .airow .tag{justify-self:start;align-self:start;margin:2px 0 0;line-height:1.5}
+  .airow h3{font-size:18px;margin:0 0 4px}
+  .airow p{margin:0;font-size:16px;color:var(--soft);max-width:60ch}
+  .aisub{font-size:15px;color:var(--soft);max-width:62ch;margin:0 0 10px}
+  @media (max-width:700px){.ai{padding:24px 20px 16px}.airow{grid-template-columns:1fr;gap:6px}}
+  @media (min-width:701px){.goods.two{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+
+<div class="bar"><div class="wrap"><a class="by" href="index.html"><svg class="pod" viewBox="0 0 487.5 208.5" role="img" aria-label="Pete Owen Design logo"><path fill="currentColor" d="M487.5,10.6h-41.2v15.5c-15.3-10.6-33.9-16.8-53.8-16.8-30.1,0-57,14.1-74.4,36-17.4-21.9-44.3-36-74.4-36s-57,14.1-74.4,36c-17.4-21.9-44.3-36-74.4-36C44.8,9.4,3.8,48,0,96.9h-.3v100.3h41.2v-14.5c15.3,10.6,33.9,16.8,53.8,16.8,30.1,0,57-14.1,74.4-36,17.4,21.9,44.3,36,74.4,36s57-14.1,74.4-36c17.4,21.9,44.3,36,74.4,36,52.4,0,95.1-42.6,95.1-95.1s0-1.3,0-1.9h0V10.6h0ZM94.6,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8ZM243.5,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8ZM392.4,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8Z"/></svg>Prepared for you by Pete Owen Design</a><span>Online check, 12 December 2026</span></div></div>
+
+<div class="wrap">
+
+<header>
+  <h1>Can people find Dancing 4 Fun online?</h1>
+  <p class="lede">You don't have a website yet, so we looked at what a parent finds when they go looking for a dance class in Barnton, and what they see on your Facebook page if they are not logged in. Here it is in plain English.</p>
+</header>
+
+<div class="score">
+  <b>3<span> gaps</span></b>
+  <p><strong>Your Facebook page is lively, well loved and already shows up on Google.</strong> The gaps are all about the families who don't know you yet. A simple website, with a free Google map listing beside it, fixes all three.</p>
+</div>
+
+<div class="big">
+  <span class="tag">The one that matters most</span>
+  <h2>You're on Google, but not on Google Maps.</h2>
+  <p>We searched Google for <strong>"dance classes Barnton Northwich children ballet tap"</strong>. The good news first: your Facebook page was the first web result, and Google's AI answer named you. But the map box above the results, the one with stars, opening times, a phone button and directions, showed three other schools: Impulse Dance Studios, Carpenter School of Dance and Sutton Stage School.</p>
+  <p>We then searched Google Maps for "Dancing 4 Fun Barnton Northwich" by name. It showed other dance schools, not you. Most likely there is no Google map listing for Dancing 4 Fun yet, or it isn't public. On a phone, the map box is often the first thing a parent taps, and searches like "dance classes near me" usually show the map first.</p>
+  <p>A Google map listing is free. Alongside a new website we would help you set one up, with your venue, phone number, classes and photos, and link the two so each backs the other up.</p>
+  <p>These were searches on 12 December 2026 from a browser in the Barnton area that already follows your page, which can lift it higher. Results vary by person, place and time.</p>
+</div>
+
+<section>
+  <h2>Two more things worth fixing</h2>
+  <p class="sub">Neither is a fault on your part. It is how Facebook works, and a website gets round both.</p>
+
+
+  <div class="item">
+    <span class="tag fix">To fix</span>
+    <h3>The timetable and fees are only sent on request</h3>
+    <p>Your posts ask people to message you with their email for the details. That works for keen families, but a parent comparing two schools at ten at night is more likely to pick the one whose times they can see.</p>
+    <p class="how">A new site would show every class by age and day, with how to book a first class right beside it.</p>
+  </div>
+
+  <div class="item">
+    <span class="tag fix">To fix</span>
+    <h3>Good news sinks within a few days</h3>
+    <p>Show dates, the free first class for adults and the summer camp each have their own post. Once newer posts arrive, they slide out of sight, and the questions come back in Messenger.</p>
+    <p class="how">A new site would keep the next show, the camp and the free trial on the front page until they are over, with your TicketSource link one tap away.</p>
+  </div>
+</section>
+
+<section>
+  <h2>What is already working</h2>
+  <p class="sub">Plenty. Your page is the reason a website would work well.</p>
+  <div class="goods two">
+    <div class="item"><span class="tag good">Working</span><h3>You come up first on Google</h3><p>Search for a ballet and tap class in Barnton and your Facebook page is the top web result, and Google's AI answer mentions you by name.</p></div>
+    <div class="item"><span class="tag good">Working</span><h3>Families love you</h3><p>Everyone who has reviewed you on Facebook recommends you, and one calls you "such a fabulous caring dance school".</p></div>
+    <div class="item"><span class="tag good">Working</span><h3>You post all the time</h3><p>Advent calendar photos, competitions, a sold-out Christmas show. That is a website's worth of news already written.</p></div>
+    <div class="item"><span class="tag good">Working</span><h3>Tickets already sell online</h3><p>Your shows use TicketSource, which a website can link to or show directly.</p></div>
+  </div>
+</section>
+
+<section class="ai">
+  <h2>Can AI assistants find you?</h2>
+  <p class="sub">More parents now ask ChatGPT, Claude or Google's AI answers things like "where can my three year old do ballet near Northwich?". We checked the four things these tools rely on, on your Facebook page. <strong>Your page passes 0 of 4.</strong> Google's own AI answer did mention you, so Google can read your page; the gaps below are about the other assistants. This is down to Facebook, not anything you have done.</p>
+  <div class="airows">
+    <div class="airow no"><span class="tag fix">To fix</span><div><h3>AI assistants are allowed in</h3><p>Facebook tells the tools used by ChatGPT, Claude and Perplexity not to read pages like yours.</p></div></div>
+    <div class="airow no"><span class="tag fix">To fix</span><div><h3>The words can be read without running the page</h3><p>These tools read a page without running its scripts. Facebook then sends them your one-line description and a login request, but none of your posts.</p></div></div>
+    <div class="airow no"><span class="tag fix">To fix</span><div><h3>Your phone number and address are written out</h3><p>Neither appears in what these tools receive. People visiting in a browser do see them; the tools don't.</p></div></div>
+    <div class="airow no"><span class="tag fix">To fix</span><div><h3>A summary file for AI tools</h3><p>This lives on your own website, so there isn't one yet. It is a short plain-text note of who you are, what you teach and where.</p></div></div>
+  </div>
+  <p class="aisub">Nobody can make an AI recommend a business, and anyone who offers to is selling nothing. What a website can do is let these tools reach your details and get them right.</p>
+</section>
+
+<section class="next">
+  <h2>What we would do</h2>
+  <p>You run a busy, caring school with proper theatre shows, and families who say so. A simple website at your own address would put your classes, ages, days and how to try a class where new families and search engines can see them, and keep the next show on the front page.</p>
+  <p>We have sketched some ideas for what that site could look like.</p>
+  <p><a class="btn" href="index.html#designs">See the design ideas</a></p>
+</section>
+
+</div>
+
+<footer><div class="wrap">
+  <p><span class="by"><svg class="pod" viewBox="0 0 487.5 208.5" role="img" aria-label="Pete Owen Design logo"><path fill="currentColor" d="M487.5,10.6h-41.2v15.5c-15.3-10.6-33.9-16.8-53.8-16.8-30.1,0-57,14.1-74.4,36-17.4-21.9-44.3-36-74.4-36s-57,14.1-74.4,36c-17.4-21.9-44.3-36-74.4-36C44.8,9.4,3.8,48,0,96.9h-.3v100.3h41.2v-14.5c15.3,10.6,33.9,16.8,53.8,16.8,30.1,0,57-14.1,74.4-36,17.4,21.9,44.3,36,74.4,36s57-14.1,74.4-36c17.4,21.9,44.3,36,74.4,36,52.4,0,95.1-42.6,95.1-95.1s0-1.3,0-1.9h0V10.6h0ZM94.6,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8ZM243.5,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8ZM392.4,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8Z"/></svg>Prepared by Pete Owen Design</span> from what your Facebook page and the web show publicly. Nothing was changed, nothing was posted, and we did not contact anyone.</p>
+  <p>How we checked: on 12 December 2026 we searched Google and Google Maps for a class near Barnton and for your name, loaded your Facebook page logged out, both in a browser and the way automated tools fetch it, and read Facebook's published rules for automated visitors. Search results vary by place and time. We did not log in to anything of yours or look at any Facebook settings.</p>
+</div></footer>
+
+</body>
+</html>
